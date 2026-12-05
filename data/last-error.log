@@ -1,2 +1,2 @@
-2026-12-05T16:11:37Z egress=3.41.210.120
+2026-12-05T22:44:00Z egress=3.42.157.128
 collect failed: worldstate unavailable: https://api.warframe.com/cdn/worldState.php -> HTTP 403 | https://content.warframe.com/dynamic/worldState.php -> HTTP 404 | https://oracle.browse.wf/worldState.json -> HTTP 403 | relay: https://r.jina.ai/https://api.warframe.com/cdn/worldState.php -> HTTP 401
